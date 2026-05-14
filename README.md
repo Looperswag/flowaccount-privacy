@@ -6,6 +6,7 @@
 
 - `index.html` - 隐私政策
 - `terms.html` - 用户协议
+- `support.html` - 技术支持与问题反馈
 
 ## 托管
 
